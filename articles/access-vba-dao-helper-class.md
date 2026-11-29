@@ -268,7 +268,8 @@ Private Function IsSqlText(ByVal s As String) As Boolean
     End If
 
     Select Case UCase$(firstWord)
-        Case "SELECT", "PARAMETERS", "INSERT", "UPDATE", "DELETE", "TRANSFORM"
+        Case "SELECT", "PARAMETERS", "INSERT", "UPDATE", "DELETE", "TRANSFORM", _
+             "CREATE", "ALTER", "DROP"
             IsSqlText = True
         Case Else
             IsSqlText = False
