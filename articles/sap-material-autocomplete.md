@@ -3,7 +3,7 @@ title: "SAP（ECC）の品目マスタをPython＋Flaskでオートコンプリ�
 emoji: "🔎"
 type: "tech"
 topics: ["python", "sap", "flask", "javascript"]
-published: true
+published: false
 ---
 
 ## はじめに
@@ -14,16 +14,16 @@ published: true
 
 ### 旧版からの主な変更点
 
-| 項目 | 旧版 | 改訂版 |
-|---|---|---|
-| 参照テーブル | `MARD`（在庫） | `MAKT`（品目テキスト）。品目名も一緒に出せる |
-| WHERE句 | 入力値をそのまま連結 | 入力値をホワイトリストで検査してから組み立て |
-| OPTIONS | 1行に詰め込み | 72文字ごとに分割（RFC_READ_TABLEの仕様） |
-| 結果の切り出し | 区切り文字で分割 | `FIELDS`のOFFSET/LENGTHで切り出し |
-| 接続情報 | コード内 | `.env`（環境変数） |
-| API | `POST /search` | `GET /api/materials?q=` |
-| JSON設定 | `JSON_AS_ASCII` | `app.json.ensure_ascii`（Flask 2.3以降） |
-| フロント | jQuery＋jQuery UI | 素のJavaScript（fetch＋デバウンス） |
+| 項目           | 旧版                 | 改訂版                                       |
+| -------------- | -------------------- | -------------------------------------------- |
+| 参照テーブル   | `MARD`（在庫）       | `MAKT`（品目テキスト）。品目名も一緒に出せる |
+| WHERE句        | 入力値をそのまま連結 | 入力値をホワイトリストで検査してから組み立て |
+| OPTIONS        | 1行に詰め込み        | 72文字ごとに分割（RFC_READ_TABLEの仕様）     |
+| 結果の切り出し | 区切り文字で分割     | `FIELDS`のOFFSET/LENGTHで切り出し            |
+| 接続情報       | コード内             | `.env`（環境変数）                           |
+| API            | `POST /search`       | `GET /api/materials?q=`                      |
+| JSON設定       | `JSON_AS_ASCII`      | `app.json.ensure_ascii`（Flask 2.3以降）     |
+| フロント       | jQuery＋jQuery UI    | 素のJavaScript（fetch＋デバウンス）          |
 
 対象読者は、SAPのテーブル構造やRFCの概要は知っている方を想定しています。
 
